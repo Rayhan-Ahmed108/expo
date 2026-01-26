@@ -1,4 +1,4 @@
-import {FlatList, StyleSheet, Text, Touchable, TouchableOpacity, View} from "react-native";
+import {FlatList, StyleSheet, Text, TouchableOpacity, View} from "react-native";
 import Ionicons from '@expo/vector-icons/Ionicons';
 import {useRouter} from "expo-router";
 
@@ -23,13 +23,13 @@ export default function Index() {
 
     const MonthItem = ({month}: { month: string }) => (
         <TouchableOpacity style={styles.listItem}
-            onPress={() => {
-                router.push(`/page2?m=${month}`);
-            }}
+                          onPress={() => {
+                              router.push(`/page2?m=${month}`);
+                          }}
 
         >
             <Text style={{fontSize: 24, margin: 10}}>{month}</Text>
-            <Ionicons name="chevron-forward" size={24} color="black" />
+            <Ionicons name="chevron-forward" size={24} color="black"/>
         </TouchableOpacity>
     );
 
@@ -42,6 +42,7 @@ export default function Index() {
                 data={data}
                 renderItem={({item}) => <MonthItem month={item}/>}
                 keyExtractor={(item, index) => index.toString()}/>
+
         </View>
     );
 }
@@ -61,7 +62,7 @@ const styles = StyleSheet.create({
 
         backgroundColor: '#f3e7be',
         borderWidth: 1,
-        borderLeftWidth:6,
+        borderLeftWidth: 6,
         borderLeftColor: '#f5a623',
         borderColor: '#ccc',
         marginVertical: 4,
