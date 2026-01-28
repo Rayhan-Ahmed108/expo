@@ -1,5 +1,5 @@
-import {Stack} from "expo-router";
 import Ionicons from "@expo/vector-icons/Ionicons";
+import { Stack } from "expo-router";
 
 export default function RootLayout() {
     return <Stack
@@ -12,10 +12,10 @@ export default function RootLayout() {
         <Stack.Screen
             name="index"
             options={{
-                title: " Home",
+                title: "Home",
                 headerLeft: (props) => (
-                              <Ionicons name="calendar" size={24} color="white" style={{marginLeft: 15}}/>
-                          )
+                    <Ionicons name="airplane" size={24} color="white" style={{marginLeft: 15}}/>
+                ),
             }}
         />
         <Stack.Screen name="page2" options={{title: "Page 2"}}/>

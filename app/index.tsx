@@ -24,7 +24,7 @@ export default function Index() {
     const MonthItem = ({month}: { month: string }) => (
         <TouchableOpacity style={styles.listItem}
                           onPress={() => {
-                              router.push(`/page2?m=${month}`);
+                              router.push(`/Next?m=${month}`);
                           }}
 
         >
@@ -60,7 +60,7 @@ const styles = StyleSheet.create({
         justifyContent: 'space-between',
         alignItems: 'center',
 
-        backgroundColor: '#f3e7be',
+        backgroundColor: '#0ca628',
         borderWidth: 1,
         borderLeftWidth: 6,
         borderLeftColor: '#f5a623',
